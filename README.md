@@ -28,7 +28,7 @@ HTML | CSS | JavaScript | Git | GitHub | VS Code
 ### 📫 Connect With Me
 - **Email:** [tobilobaoluwasegun625@gmail.com](mailto:tobilobaoluwasegun625@gmail.com)  
 - **LinkedIn:** [linkedin.com/in/thetobsdev](https://www.linkedin.com/in/thetobsdev)  
-- **GitHub:** [github.com/thetobsdev](https://github.com/thetobsdev)
+- **GitHub:** [github.com/thetobsdev](https://github.com/thetobsdev1)
 
 ---
 
